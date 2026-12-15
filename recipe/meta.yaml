@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3hyperband
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 53248a7ecedd8720c36a087c3db766c61820aa3513d1cbf3e20bf5dfbbafd7f3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
